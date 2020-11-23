@@ -1,1 +1,1 @@
-This wiki documents all releases and commands of the BouncingCubeThing python script.
+# This wiki documents all releases and commands of the BouncingCubeThing python script.
