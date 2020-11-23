@@ -1,0 +1,23 @@
+Usable commands during setup include:
+* Help
+** Shows a list of all usable commands during setup.
+* Version
+** Shows the version of the script and links to the github page.
+* Start
+** Start exits the setup and launches a pygame window.
+* Spos
+** Spos lets you change the start position of the cube.
+* Colour
+** Colour lets you change the colour of the cube.
+* Resolution
+** Resolution lets you change the size of the pygame window.
+* Speed
+** Speed allows you to change the vertical and horizontal speed of the cube.
+* Fps
+** Fps allows you to change the maximum fps of the pygame window.
+* Background
+** Background lets you change the colour of the background.
+* Config
+** Config loads a basic configuration that is meant for testing purposes.
+* Size
+** Size lets you change the height and width of the cube.
