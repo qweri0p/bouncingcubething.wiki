@@ -25,3 +25,5 @@ Usable commands during setup include:
 ** Drawbg toggles if the background should update every frame.
 * Title
 ** Title lets you change the name lf the pygame window.
+* Exit
+** Exits the setup.
