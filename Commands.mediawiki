@@ -21,3 +21,7 @@ Usable commands during setup include:
 ** Config loads a basic configuration that is meant for testing purposes.
 * Size
 ** Size lets you change the height and width of the cube.
+* Drawbg
+** Drawbg toggles if the background should update every frame.
+* Title
+** Title lets you change the name lf the pygame window.
